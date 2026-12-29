@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.pkl
+*.pt
+*.pth
+*.npy
+data/bindingdb_kd.tab
+.pytest_cache/
